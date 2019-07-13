@@ -5,4 +5,5 @@
 
 Here You can follow the adventures of two brave engineer-pilots as they design and fly their first DIY Quadcopter...
 
-***STAY TUNED...***
+## Semi successful flight
+https://www.youtube.com/watch?v=v0XamV4wsI0
